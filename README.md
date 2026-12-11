@@ -10,12 +10,12 @@ Actividades de la asignatura Programación Orientada a Objetos (2026-2S), desarr
 
 | Actividad | Tema | Contenido |
 |---|---|---|
-| 1 | Programas por consola | Ejercicios resueltos 4 y 5, y propuestos 12, 14 y 17: edades, suma de variables, salario neto, cuadrado y cubo de un número, y área de un círculo. |
-| 2 | Clases y objetos | Clases Persona, Planeta, Automovil, CuentaBancaria y figuras geométricas planas. |
-| 3 | Interfaces gráficas | Ejercicio 8.2: estadísticas de cinco notas. Ejercicio 8.3: volumen y superficie de figuras 3D usando herencia. |
-| 4 | Manejo de excepciones | Ejercicios 6.4 a 6.8 con interfaz gráfica: división, vendedor, cálculos numéricos, equipo de desarrolladores y lectura de un archivo. |
-| 5 | Aplicaciones con varias ventanas | Ejercicio 8.4: nómina de empleados. Ejercicio 8.5: gestión de huéspedes y habitaciones de un hotel. |
-| 6 | Interfaz gráfica y archivos de texto | Directorio de contactos: formulario con los botones Crear, Leer, Actualizar y Eliminar (CRUD) que guarda los contactos en un archivo de texto. Ver su README. |
+| [1] | Programas por consola | Ejercicios resueltos 4 y 5, y propuestos 12, 14 y 17: edades, suma de variables, salario neto, cuadrado y cubo de un número, y área de un círculo. |
+| [2] | Clases y objetos | Clases Persona, Planeta, Automovil, CuentaBancaria y figuras geométricas planas. |
+| [3] | Interfaces gráficas | Ejercicio 8.2: estadísticas de cinco notas. Ejercicio 8.3: volumen y superficie de figuras 3D usando herencia. |
+| [4] | Manejo de excepciones | Ejercicios 6.4 a 6.8 con interfaz gráfica: división, vendedor, cálculos numéricos, equipo de desarrolladores y lectura de un archivo. |
+| [5] | Aplicaciones con varias ventanas | Ejercicio 8.4: nómina de empleados. Ejercicio 8.5: gestión de huéspedes y habitaciones de un hotel. |
+| [6] | Interfaz gráfica y archivos de texto | Directorio de contactos: formulario con los botones Crear, Leer, Actualizar y Eliminar (CRUD) que guarda los contactos en un archivo de texto. Ver su README. |
 
 ## Ejecución
 

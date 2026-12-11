@@ -16,7 +16,7 @@ Aplicación de escritorio en **Java Swing** que administra una agenda de contact
 | Botón | Qué hace |
 |---|---|
 | **Crear** | Agrega un contacto con el nombre y el número escritos en el formulario. No permite nombres ni números repetidos. |
-| **Lee** | Si hay un nombre escrito, busca ese contacto y muestra su número. Si el nombre está vacío, vuelve a leer el archivo y lista todos los contactos. |
+| **Leer** | Si hay un nombre escrito, busca ese contacto y muestra su número. Si el nombre está vacío, vuelve a leer el archivo y lista todos los contactos. |
 | **Actualizar** | Cambia el número del contacto que tiene el nombre escrito. |
 | **Eliminar** | Elimina el contacto que tiene el nombre escrito, después de pedir confirmación. |
 | **Limpiar** | Vacía los campos del formulario. |
@@ -24,7 +24,7 @@ Aplicación de escritorio en **Java Swing** que administra una agenda de contact
 Además:
 
 - La tabla muestra todos los contactos del archivo y se actualiza después de cada operación.
-- Al hacer clic en una fila de la tabla, sus datos pasan al formulario, lo que facilita usar Update y Delete.
+- Al hacer clic en una fila de la tabla, sus datos pasan al formulario, lo que facilita usar Actualizar y Eliminar.
 - Los mensajes de éxito aparecen en la parte inferior de la ventana. Los errores también se muestran en un cuadro de diálogo.
 
 ### Validaciones
@@ -69,7 +69,7 @@ java -cp out agenda.Main
 ## Estructura del proyecto
 
 ```text
-crud-contactos-java/
+Actividad6/
 ├── README.md
 └── src/agenda/
     ├── Main.java                     Crea la ventana y arranca la aplicación
